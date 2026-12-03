@@ -1,5 +1,12 @@
 [
   {
+    "title": "The risk of having an account everywhere: cleaning it up with bots",
+    "url": "https://danieldias.dev/en/blog/the-risk-of-having-an-account-everywhere",
+    "category": "AI",
+    "published_at": "2026-12-02T15:05:34+00:00",
+    "reading_minutes": 12
+  },
+  {
     "title": "How to organise your Grok Bots: one bot, one job",
     "url": "https://danieldias.dev/en/blog/one-bot-one-job-tidying-up-grok-bots",
     "category": "AI",
@@ -26,12 +33,5 @@
     "category": "AI",
     "published_at": "2026-10-27T21:42:20+00:00",
     "reading_minutes": 6
-  },
-  {
-    "title": "Half a million small databases: how Brazil counts 125 million votes in one night",
-    "url": "https://danieldias.dev/en/blog/how-brazil-counts-125-million-votes-in-one-night",
-    "category": "SYSTEM DESIGN",
-    "published_at": "2026-10-10T09:14:06+00:00",
-    "reading_minutes": 10
   }
 ]

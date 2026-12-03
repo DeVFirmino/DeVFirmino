@@ -157,15 +157,15 @@ Each edition of a post lives in its own Markdown file. I built a local tool to p
 
 <!-- BLOG-POST-LIST:START -->
 <p>
-<a href="https://danieldias.dev/en/blog/one-bot-one-job-tidying-up-grok-bots"><img src="assets/readme-blog/post-1.svg" alt="How to organise your Grok Bots: one bot, one job. 10 Nov 2026 · 6 MIN." width="400"></a>
-<a href="https://danieldias.dev/en/blog/one-agent-loop-or-many"><img src="assets/readme-blog/post-2.svg" alt="One agent loop, or many? A faster run with a missing delivery date. 8 Nov 2026 · 7 MIN." width="400"></a>
+<a href="https://danieldias.dev/en/blog/the-risk-of-having-an-account-everywhere"><img src="assets/readme-blog/post-1.svg" alt="The risk of having an account everywhere: cleaning it up with bots. 2 Dec 2026 · 12 MIN." width="400"></a>
+<a href="https://danieldias.dev/en/blog/one-bot-one-job-tidying-up-grok-bots"><img src="assets/readme-blog/post-2.svg" alt="How to organise your Grok Bots: one bot, one job. 10 Nov 2026 · 6 MIN." width="400"></a>
 </p>
 <p>
-<a href="https://danieldias.dev/en/blog/october-2026-in-17-security-incidents"><img src="assets/readme-blog/post-3.svg" alt="October 2026 in 17 security incidents, and what they have in common. 30 Oct 2026 · 10 MIN." width="400"></a>
-<a href="https://danieldias.dev/en/blog/when-your-rag-pipeline-becomes-an-attack-surface"><img src="assets/readme-blog/post-4.svg" alt="When your RAG pipeline becomes an attack surface. 27 Oct 2026 · 6 MIN." width="400"></a>
+<a href="https://danieldias.dev/en/blog/one-agent-loop-or-many"><img src="assets/readme-blog/post-3.svg" alt="One agent loop, or many? A faster run with a missing delivery date. 8 Nov 2026 · 7 MIN." width="400"></a>
+<a href="https://danieldias.dev/en/blog/october-2026-in-17-security-incidents"><img src="assets/readme-blog/post-4.svg" alt="October 2026 in 17 security incidents, and what they have in common. 30 Oct 2026 · 10 MIN." width="400"></a>
 </p>
 <p>
-<a href="https://danieldias.dev/en/blog/how-brazil-counts-125-million-votes-in-one-night"><img src="assets/readme-blog/post-5.svg" alt="Half a million small databases: how Brazil counts 125 million votes in one night. 10 Oct 2026 · 10 MIN." width="400"></a>
+<a href="https://danieldias.dev/en/blog/when-your-rag-pipeline-becomes-an-attack-surface"><img src="assets/readme-blog/post-5.svg" alt="When your RAG pipeline becomes an attack surface. 27 Oct 2026 · 6 MIN." width="400"></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
