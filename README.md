@@ -120,12 +120,9 @@ Each edition of a post lives in its own Markdown file. I built a local tool to p
 <sub>.NET · RAZOR PAGES · MARKDOWN · DOCKER</sub>
 
 <details>
-<summary><b>Six more projects</b></summary>
+<summary><b>Five more projects</b></summary>
 
 <br>
-
-[**Sports Betting API**](https://github.com/DeVFirmino/SportsBetting) — a .NET API for trying the same bet request twice and inspecting the saved bet and wallet balance. [Live API ↗](https://sportsbetting-api.nicewave-b8afa4cf.westeurope.azurecontainerapps.io/swagger/index.html) (scales to zero)<br>
-<sub>.NET · ASP.NET CORE · SQL SERVER · AZURE</sub>
 
 [**PayMaestro**](https://github.com/DeVFirmino/PayMaestro) — a .NET example of when a card payment moves to another provider and when a decline ends the attempt.<br>
 <sub>.NET · ASP.NET CORE · EF CORE · SQLITE</sub>
